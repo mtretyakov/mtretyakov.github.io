@@ -1,0 +1,28 @@
+Downloaded for self-hosting. Runtime does not use any external font service.
+
+inter-cyrillic.woff2
+Family: Inter
+Weight: variable 100–900, normal
+Source: https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa0ZL7W0Q5n-wU.woff2
+Bytes: 18744
+
+inter-latin.woff2
+Family: Inter
+Weight: variable 100–900, normal
+Source: https://fonts.gstatic.com/s/inter/v20/UcC73FwrK3iLTeHuS_nVMrMxCp50SjIa1ZL7W0Q5nw.woff2
+Bytes: 48432
+
+roboto-condensed-cyrillic.woff2
+Family: Roboto Condensed
+Weight: variable 100–900, normal
+Source: https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19a7DQk6YvNkeg.woff2
+Bytes: 24828
+
+roboto-condensed-latin.woff2
+Family: Roboto Condensed
+Weight: variable 100–900, normal
+Source: https://fonts.gstatic.com/s/robotocondensed/v31/ieVl2ZhZI2eCN5jzbjEETS9weq8-19K7DQk6YvM.woff2
+Bytes: 46080
+
+License Inter: https://raw.githubusercontent.com/google/fonts/main/ofl/inter/OFL.txt
+License Roboto Condensed: https://raw.githubusercontent.com/google/fonts/main/ofl/robotocondensed/OFL.txt

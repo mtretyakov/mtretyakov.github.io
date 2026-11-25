@@ -3,24 +3,35 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101722">
-  <title>Impressum | Mykhaylo Tretyakov Kandidat №42</title>
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css?v=campaign-1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#181818">
+  <title>Impressum | Mykhaylo Tretyakov – Mitglied des 2. Jugendparlaments Braunschweig</title>
+  <link rel="icon" href="assets/main-page/favicon.svg" type="image/svg+xml">
+  <link rel="stylesheet" href="assets/main-page/styles.css?v=3">
+  <link rel="stylesheet" href="assets/main-page/about.css?v=2">
+  <link rel="stylesheet" href="assets/main-page/legal.css">
+  <script src="assets/main-page/navigation.js?v=3" defer></script>
 </head>
-<body class="document-page">
-  <header class="document-topbar">
-    <div class="wrap">
-      <a class="document-back" href="index.html#home"><span>←</span> Zurück zur Hauptseite</a>
-    </div>
+<body>
+  <a class="skip-link" href="#main">Zum Inhalt</a>
+  <header class="masthead about-masthead">
+    <a class="about-back about-header-back" href="index.html" aria-label="Zurück zur Startseite"><span class="menu-label about-back-label"><span aria-hidden="true">←</span><span class="about-back-text">Zurück</span></span></a>
+    <p class="role-strip">Mitglied <em>des </em><strong>2. Jugendparlaments Braunschweig</strong></p>
+    <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="menu-label">Menü</span></button>
+    <nav class="menu" id="main-navigation" aria-label="Hauptnavigation" aria-hidden="true" inert>
+      <div class="menu-sections">
+        <a href="index.html">Startseite</a>
+        <a href="ueber-mich.html">Über mich</a>
+        <a href="index.html#aktuelles">Aktuelles</a>
+        <a href="#kontakt">Kontakt</a>
+      </div>
+    </nav>
   </header>
 
-  <main>
-    <section class="document-hero">
-      <div class="wrap">
-        <h1>Impressum</h1>
-        <div class="document-badge">Angaben gemäß §5 TMG</div>
-      </div>
+  <main class="document-page document-page--impressum" id="main">
+    <section class="about-intro document-hero" aria-labelledby="document-title">
+      <h1 id="document-title">Impressum</h1>
+      <div class="document-badge">Angaben gemäß § 5 TMG</div>
     </section>
 
     <article class="document-body">
@@ -35,23 +46,50 @@
             <h2>Kontakt</h2>
             <div class="document-contact">
               <p><strong>Telefon:</strong> 0175 7432903</p>
-              <p><strong>E-Mail:</strong> <a href="mailto:mishatret2010@gmail.com">mishatret2010@gmail.com</a></p>
+              <p><strong>E-Mail:</strong> <a href="mailto:mykhaylo.tretyakov@jupabs.de">mykhaylo.tretyakov@jupabs.de</a></p>
             </div>
           </div>
         </div>
 
         <div class="document-note">
-          <p><strong>Verantwortlich für den Inhalt nach §55 Abs. 2 RStV:</strong><br>Mykhaylo Tretyakov, Kamp 10A, 38122 Braunschweig</p>
+          <p><strong>Verantwortlich für den Inhalt nach § 55 Abs. 2 RStV:</strong><br>Mykhaylo Tretyakov, Kamp 10A, 38122 Braunschweig</p>
         </div>
 
-        <p>Diese Webseite dient der persönlichen Präsentation als Kandidat für das Jugendparlament Braunschweig und verfolgt keine kommerziellen Zwecke.</p>
+        <p>Diese Webseite dient der persönlichen Präsentation als Mitglied des 2. Jugendparlaments Braunschweig und verfolgt keine kommerziellen Zwecke.</p>
 
         <div class="document-source">
           <p>Quelle: <a href="https://www.e-recht24.de">eRecht24.de</a></p>
-          <p>&copy; 2026 Mykhaylo Tretyakov | Kandidat №42 für das Jugendparlament Braunschweig</p>
+          <p>&copy; 2026 Mykhaylo Tretyakov | Mitglied des 2. Jugendparlaments Braunschweig</p>
         </div>
       </div>
     </article>
   </main>
+  <footer class="site-footer" id="kontakt">
+    <div class="site-footer-grid">
+      <div class="site-footer-identity">
+        <h3>Mykhaylo Tretyakov</h3>
+        <p class="footer-description">Mitglied des Jugendparlaments Braunschweig.</p>
+        <p class="footer-profile">@tretyakov.mischa auf <a href="https://www.instagram.com/tretyakov.mischa?evlk=MWlsbHFubXozcHEzbA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+      </div>
+      <nav aria-label="Fußnavigation">
+        <h3>Navigation</h3>
+        <a href="index.html">Startseite</a>
+        <a href="ueber-mich.html">Über mich</a>
+        <a href="index.html#aktuelles">Aktuelles</a>
+        <a href="#kontakt">Kontakt</a>
+      </nav>
+      <div>
+        <h3>Kontakt</h3>
+        <a href="https://www.instagram.com/tretyakov.mischa?evlk=MWlsbHFubXozcHEzbA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+        <a href="mailto:mykhaylo.tretyakov@jupabs.de">E-Mail senden</a>
+      </div>
+      <nav aria-label="Rechtliches">
+        <h3>Rechtliches</h3>
+        <a href="impressum.html">Impressum</a>
+        <a href="datenschutz.html">Datenschutz</a>
+      </nav>
+    </div>
+    <p class="footer-legal">Diese Seite ist eine offizielle Präsentation eines Mitglieds des Jugendparlaments Braunschweig.</p>
+  </footer>
 </body>
 </html>

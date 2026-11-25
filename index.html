@@ -3,199 +3,113 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="theme-color" content="#101722">
-  <meta name="description" content="Mykhaylo Tretyakov, Kandidat №42 für das Jugendparlament Braunschweig.">
-  <title>Mykhaylo Tretyakov | Kandidat №42 Jugendparlament Braunschweig</title>
-  <link rel="icon" href="assets/images/favicon.svg" type="image/svg+xml">
-  <link rel="stylesheet" href="assets/css/styles.css?v=campaign-1">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#181818">
+  <meta name="description" content="Mischa Tretyakov, Mitglied des 2. Jugendparlaments Braunschweig. Aktuelles aus dem Jugendparlament.">
+  <title>Mischa Tretyakov — Jugendparlament Braunschweig</title>
+  <link rel="icon" href="assets/main-page/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="assets/main-page/fonts/Merriweather-optical.woff" as="font" type="font/woff" crossorigin>
+  <link rel="preload" href="assets/main-page/fonts/Inter-optical.woff" as="font" type="font/woff" crossorigin>
+  <link rel="stylesheet" href="assets/main-page/styles.css?v=3">
+  <link rel="stylesheet" href="assets/main-page/text-reveal.css">
+  <script src="assets/main-page/text-reveal.js" defer></script>
+  <script src="assets/main-page/navigation.js?v=3" defer></script>
 </head>
 <body>
-  <header class="site-header">
-    <div class="masthead">
-      <a class="brand" href="#home" aria-label="Startseite">
-        <strong>Mykhaylo Tretyakov</strong>
-        <span>Kandidat №42</span>
-      </a>
-
-      <button class="menu-toggle" type="button" aria-label="Navigation öffnen" aria-expanded="false" aria-controls="main-menu">
-        <span></span>
-      </button>
-
-      <nav class="menu" id="main-menu" aria-label="Hauptnavigation">
-        <a href="#about">Über Mich</a>
-        <a href="#details">Meine Ziele</a>
-        <a href="#vote">Wie Wählen?</a>
-        <a class="donate" href="#stimmabgabe">Jetzt Unterstützen</a>
+  <a class="skip-link" href="#main">Zum Inhalt</a>
+  <div class="page" id="top">
+    <header class="masthead">
+      <p class="role-strip">Mitglied <em>des </em><strong>2. Jugendparlaments Braunschweig</strong></p>
+      <button class="menu-button" type="button" aria-expanded="false" aria-controls="main-navigation"><span class="menu-label">Menü</span></button>
+      <nav class="menu" id="main-navigation" aria-label="Hauptnavigation" aria-hidden="true" inert>
+        <div class="menu-sections">
+          <a href="#top">Startseite</a>
+          <a href="ueber-mich.html">Über mich</a>
+          <a href="#aktuelles">Aktuelles</a>
+          <a href="#kontakt">Kontakt</a>
+        </div>
       </nav>
-
-      <div class="languages" aria-label="Sprachauswahl">
-        <a href="ru.html">RU</a>
-        <a href="ua.html">UA</a>
-      </div>
-    </div>
-  </header>
-
-  <main>
-    <section class="platform-strip" aria-label="Wahlplattform">
-      <div class="wrap">
-        <a class="button" href="https://dialog.braunschweig.de/qp/l/jupawahl2026">Zur Wahlplattform!</a>
-      </div>
-    </section>
-
-    <section class="hero" id="home">
-      <div class="hero-inner">
-        <div class="hero-copy">
-          <h1>Mykhaylo<br>Tretyakov</h1>
-          <p class="lead">Kandidat für das Jugendparlament Braunschweig. Ich setze mich für eine Stadt ein, in der junge Menschen mitbestimmen und ihre Zukunft aktiv gestalten können.</p>
-          <div class="candidate-number">Kandidat <b>№42</b></div>
-        </div>
-
-        <figure class="hero-photo">
-          <img src="assets/images/bio-portrait.webp" alt="Mykhaylo Tretyakov">
-        </figure>
-      </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="wrap two-col">
-        <div class="copy">
-          <div class="section-head">
-            <span class="section-label">PORTFOLIO</span>
-            <h2>Über Mich</h2>
-            <p>Schüler des Gymnasiums Raabeschule. Mein Name ist Mykhaylo, aber du kannst mich auch Mischa nennen, so nennen mich meine Freunde.</p>
+    </header>
+    <main id="main">
+      <section class="introduction" aria-labelledby="name">
+        <img class="portrait" src="assets/main-page/portrait-halftone-nov25.png" alt="Schwarzweißes Rasterporträt von Mischa Tretyakov" width="2880" height="2346" fetchpriority="high">
+        <div class="hero">
+          <div class="hero-title">
+            <p class="nickname">‘Mischa’</p>
+            <h1 id="name">TRETYAKOV</h1>
           </div>
-
-          <p>Ich bin 15 Jahre alt und wurde in Odessa, am Schwarzen Meer in der Ukraine, geboren. Seit 2023 lebe ich nun dauerhaft in Deutschland. Meine Familie und ich lieben dieses Land sehr und respektieren seine Traditionen. Hier habe ich viele Freunde und enge Verwandte.</p>
-          <p>Ich besuche die 10. Klasse des Gymnasiums Raabeschule. Auch mein jüngerer Bruder geht auf diese Schule.</p>
-          <p>Zu meinen Hobbys gehören Skifahren und Schwimmen. Ich bin Mitglied der DLRG, der Deutschen Lebens-Rettungs-Gesellschaft.</p>
-          <p>Seit mehr als 5 Jahren besuche ich eine IT-Akademie. Im letzten Jahr habe ich ein Zwischenzeugnis erhalten, das meine Fähigkeiten in verschiedenen Programmiersprachen wie Python, HTML und CSS bestätigt.</p>
-          <p>Mein Lebensweg hat dazu geführt, dass ich vor meiner Ankunft in Deutschland bereits mehrere Schulen in verschiedenen Ländern besucht habe. Ich glaube, dass ich dadurch interessante und wertvolle Erfahrungen gesammelt habe, die ich in das Leben der Schülerinnen und Schüler in Braunschweig einbringen könnte. Ein frischer Blick von außen und gute Ideen sind immer hilfreich!</p>
         </div>
-
-        <aside class="photo-panel">
-          <img src="assets/images/mykhaylo.webp" alt="Mykhaylo Tretyakov">
-        </aside>
-      </div>
-    </section>
-
-    <section class="section alt" id="details">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="section-label">MEINE VISION FÜR BRAUNSCHWEIG</span>
-          <h2>Meine Hauptziele</h2>
-          <p>Als Mitglied des Jugendparlaments werde ich mich für folgende Schwerpunkte einsetzen, um Braunschweig noch lebenswerter für junge Menschen zu gestalten.</p>
-          <p>Mir gefällt vieles am deutschen Bildungssystem. Trotzdem bin ich, als ich vor zwei Jahren an meine jetzige Schule gekommen bin, auf einige Schwierigkeiten gestoßen. Am Anfang dachte ich, dass diese Probleme nur mich betreffen. Später habe ich jedoch festgestellt, dass auch meine Mitschüler, die ihr ganzes Leben in Deutschland leben und hier zur Schule gehen, mit ähnlichen Problemen konfrontiert sind.</p>
+        <div class="identity" id="about" tabindex="-1">
+          <div class="narrow">
+            <p class="bio">Mischa ist zurzeit 16 Jahre alt (geb. am 15.03.2010). Er wurde in Odessa (Ukraine) geboren. Seit 2023 lebt er in Braunschweig und besucht das Gymnasium Raabeschule. Seit 2026 ist er<span class="serif-space"> </span><strong>Mitglied </strong><em>des 2. </em><strong>Jugendparlaments Braunschweig.</strong></p>
+            <div class="biography">
+              <a class="read-more" href="ueber-mich.html">Mehr lesen<span class="expand-icon" aria-hidden="true"></span></a>
+            </div>
+          </div>
         </div>
+      </section>
+<section class="news-section" id="aktuelles" aria-labelledby="news-title">
+  <div class="news-heading">
+    <h2 id="news-title">AKTUELLES</h2>
+    <p><em>aus dem </em><strong>Jugendparlament</strong></p>
+  </div>
 
-        <div class="goals">
-          <article class="goal">
-            <h3>Bewertungstransparenz</h3>
-            <p class="summary">Transparente Bewertungskriterien in allen Fächern im freien Zugang</p>
-            <p>Ich habe festgestellt, dass die Bewertung nicht immer objektiv und nachvollziehbar ist. Besonders betrifft das die mündlichen Leistungen. Häufig entspricht die Note, die am Ende im Zeugnis steht, nicht dem, was man selbst erwartet hat oder was man für gerecht hält.</p>
-            <p>Dabei sind Noten von großer Bedeutung. Von ihnen kann unsere Zukunft abhängen – ob wir einen bestimmten Praktikumsplatz bekommen, eine bestimmte Ausbildung beginnen können oder an einer bestimmten Universität angenommen werden.</p>
-            <p>Ich würde mir wünschen, dass in den Schulregeln in Braunschweig klar und verbindlich festgelegt wird, nach welchen Kriterien in allen Schulfächern bewertet wird. Diese Kriterien sollten in Form eines zugänglichen und transparenten Dokuments veröffentlicht werden. So könnte jeder Schüler einen klaren Plan erstellen, wie er seine Endnote verbessern kann. Die Bewertung sollte nicht vom subjektiven Eindruck oder von der Stimmung der Lehrkraft abhängen.</p>
-            <p>Außerdem halte ich es für sinnvoll, dass an jeder Schule eine digitale Plattform, ähnlich wie zum Beispiel IServ, geführt wird, in der alle aktuellen Noten eingetragen werden – insbesondere auch die mündlichen Noten. Alternativ sollte es zumindest ein anderes transparentes System geben, in dem mündliche Leistungen regelmäßig dokumentiert und für Schüler einsehbar gemacht werden.</p>
-          </article>
-
-          <article class="goal">
-            <h3>Digitalkostenfreiheit</h3>
-            <p class="summary">Geräte für den Unterricht sollten kostenlos sein</p>
-            <p>Ein weiteres wichtiges Problem, das ich gemeinsam mit meinen Mitschülern sehe, ist die Notwendigkeit, teure elektronische Geräte für den Unterricht anzuschaffen. Für viele Familien stellt das eine erhebliche finanzielle Belastung dar.</p>
-            <p>Deshalb wäre es aus meiner Sicht richtig:</p>
-            <ol>
-              <li>einen Austausch- bzw. Leihfonds einzurichten, bei dem bestimmte Geräte kostenlos oder zu einer geringen Gebühr ausgeliehen werden können – ähnlich wie Bücher in einer Bibliothek. So hätten alle Schüler die gleichen Voraussetzungen für den Unterricht.</li>
-              <li>die technischen Systemanforderungen an allen Schulen in Braunschweig zu vereinheitlichen. Dadurch würde vermieden, dass ein Schüler bei einem Schulwechsel gezwungen ist, ein neues Gerät zu kaufen, nur weil andere Programme oder andere technische Standards verlangt werden.</li>
-            </ol>
-          </article>
-
-          <article class="goal">
-            <h3>Zugänglicher Sport</h3>
-            <p class="summary">Subventionen für sportliche Aktivitäten für Schülerinnen und Schüler in Braunschweig</p>
-            <p>Aus eigener Erfahrung habe ich erlebt, dass es schwierig sein kann, bestimmte Sportarten – zum Beispiel Schwimmen – regelmäßig auszuüben. Oft ist man gezwungen, einem Verein beizutreten. In vielen Vereinen gibt es jedoch keine freien Plätze, und man muss sich auf eine Warteliste setzen lassen und lange warten.</p>
-            <p>Gleichzeitig bleibt der Preis nur dann relativ niedrig, wenn man Mitglied in einem solchen Verein ist. Sportangebote in modernen Fitnessstudios oder in privaten Kursen sind ohne die Unterstützung eines Vereins deutlich teurer. Und selbst wenn es Ermäßigungen für Schüler gibt, fallen diese in der Praxis oft gering aus.</p>
-            <p>Ein positives Beispiel zeigt, dass Veränderungen möglich sind: Durch die Initiative des Jugendparlaments wurde der Preis für das Schülerticket im öffentlichen Nahverkehr gesenkt. Ich bin der Meinung, dass ähnliche Subventionen aus dem städtischen Haushalt auch für sportliche Aktivitäten erreicht werden könnten – zum Beispiel für die Nutzung von Fitnessstudios oder anderen Sporteinrichtungen in Braunschweig.</p>
-          </article>
-
-          <article class="goal">
-            <h3>Förderung von Integration</h3>
-            <p class="summary">Mehr Unterstützung für Jugendliche, die Deutsch lernen -- das ist wichtig für erfolgreiches Lernen und Integration.</p>
-            <p>Informationsunterstützung für Familien, die kürzlich angekommen sind -- viele Familien wissen einfach nicht über die Möglichkeiten für Kinder und Jugendliche Bescheid.</p>
-            <p>Mehr gemeinsame Aktivitäten für Jugendliche verschiedener Kulturen -- damit die Integration leichter fällt, Freundschaften entstehen und man sich als Teil der Gesellschaft fühlt.</p>
-          </article>
-        </div>
-      </div>
-    </section>
-
-    <section class="section vote-band" id="vote">
-      <div class="wrap">
-        <div class="section-head">
-          <span class="section-label">DEINE STIMME ZÄHLT</span>
-          <h2>So kannst du wählen</h2>
-          <p>Die Wahl zum Jugendparlament Braunschweig findet im Zeitraum 23. Februar bis 6. März 2026 statt. Alle Jugendlichen zwischen 14 und 21 Jahren mit Wohnsitz in Braunschweig sind wahlberechtigt.</p>
-        </div>
-
-        <div class="steps">
-          <article class="step">
-            <span class="step-number">1</span>
-            <h3>Wahlberechtigung prüfen</h3>
-            <p>Du bist zwischen 14 und 21 Jahre alt und hast deinen Wohnsitz in Braunschweig? Dann bist du wahlberechtigt!</p>
-          </article>
-
-          <article class="step">
-            <span class="step-number">2</span>
-            <h3>Informieren &amp; Entscheiden</h3>
-            <p>Lerne die Kandidat:innen und ihre Ziele. Jede Stimme ist wichtig für die Zukunft unserer Stadt. Entscheide, wer deine Interessen am besten vertritt. Du kannst dich maximal für 5 verschiedene Personen entscheiden.</p>
-          </article>
-
-          <article class="step">
-            <span class="step-number">3</span>
-            <h3>Deine Stimme abgeben</h3>
-            <p>Bis 20. Februar bekommst du einen Brief mit deinem eigenem Code, den du auf der offiziellen <a href="https://dialog.braunschweig.de/qp/l/jupawahl2026"><u>Wahlplattform</u></a> eintragen kannst. Da kannst du deine Stimme abgeben.</p>
-          </article>
-        </div>
-
-        <div class="reminder" id="stimmabgabe">
-          <h3>Wichtig bei der Stimmabgabe:</h3>
-          <p>Wenn du mich, Mykhaylo Tretyakov, unterstützen möchtest, gib bitte folgende Nummer an:</p>
-          <strong class="number-42">42</strong>
-          <p>Mit deiner Stimme für Kandidat №42 unterstützt du meine Vision für ein jugendgerechtes Braunschweig!</p>
-        </div>
-      </div>
-    </section>
-  </main>
-
-  <footer class="footer">
-    <div class="wrap">
-      <div class="footer-grid">
-        <div>
-          <h4>Mykhaylo Tretyakov</h4>
-          <p>Kandidat für das Jugendparlament Braunschweig.</p>
-        </div>
-
-        <div>
-          <h4>Navigation</h4>
-          <a href="#home">Startseite</a>
-          <a href="#about">Über Mich</a>
-          <a href="#details">Meine Ziele</a>
-          <a href="#vote">Wie Wählen?</a>
-        </div>
-
-        <div>
-          <h4>Kontakt</h4>
-          <a href="mailto:m.tretyakov@proton.me">E-Mail senden</a>
-        </div>
-
-        <div>
-          <h4>Rechtliches</h4>
-          <a href="impressum.html">Impressum</a>
-          <a href="datenschutz.html">Datenschutz</a>
-        </div>
-      </div>
-
-      <p class="legal">&copy; 2026 Mykhaylo Tretyakov | Kandidat №42 für das Jugendparlament Braunschweig<br>Diese Seite ist eine offizielle Kandidatenpräsentation für die Jugendparlamentswahl 2026.</p>
+  <article class="news-item news-item--1" aria-labelledby="news-1-title">
+    <img class="news-photo" src="assets/main-page/news-1.png" width="386" height="386" alt="Foto zum Gedenktag zur Reichspogromnacht" loading="lazy" decoding="async">
+    <div class="news-copy">
+      <h3 class="news-item-title" id="news-1-title"><em>Gedenktag zur</em> <strong>Reichspogromnacht</strong></h3>
+      <p class="news-date"><time datetime="2026-11-09">09.11.2026</time></p>
+      <a class="news-link" href="https://www.instagram.com/p/Dfh_NFREdyP/?avpt=MWVneGNzOGg1emo0bw==" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
     </div>
-  </footer>
+  </article>
 
-  <script src="assets/js/navigation.js"></script>
+  <article class="news-item news-item--2" aria-labelledby="news-2-title">
+    <img class="news-photo" src="assets/main-page/news-2.png" width="386" height="386" alt="Ergebnisse der Wahl zum Jugendparlament" loading="lazy" decoding="async">
+    <div class="news-copy">
+      <h3 class="news-item-title" id="news-2-title"><em>Wahl zum JuPa</em><strong>Ergebnisse</strong></h3>
+      <p class="news-description">Mischa gewinnt einen Sitz.</p>
+      <p class="news-date"><time datetime="2026-03-09">09.03.2026</time></p>
+      <a class="news-link" href="https://www.instagram.com/p/DVp1AoUCLaz/?avpt=MW0wNmZhMDdrdTFpcA==" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+    </div>
+  </article>
+
+  <article class="news-item news-item--3" aria-labelledby="news-3-title">
+    <img class="news-photo" src="assets/main-page/news-3.png" width="386" height="386" alt="Mischa Tretyakov" loading="lazy" decoding="async">
+    <div class="news-copy">
+      <h3 class="news-item-title" id="news-3-title"><em>Kandidat für das</em><strong>Jugendparlament</strong></h3>
+      <p class="news-date"><time datetime="2026-02-26">26.02.2026</time></p>
+      <a class="news-link" href="https://www.instagram.com/p/DVPBx0CCEv6/?jplx=dWJoMGdkbWZudmdp" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+    </div>
+  </article>
+</section>
+    </main>
+<footer class="site-footer" id="kontakt">
+  <div class="site-footer-grid">
+    <div class="site-footer-identity">
+      <h3>Mykhaylo Tretyakov</h3>
+      <p class="footer-description">Mitglied des Jugendparlaments Braunschweig.</p>
+      <p class="footer-profile">@tretyakov.mischa auf <a href="https://www.instagram.com/tretyakov.mischa?evlk=MWlsbHFubXozcHEzbA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a></p>
+    </div>
+    <nav aria-label="Fußnavigation">
+      <h3>Navigation</h3>
+      <a href="#top">Startseite</a>
+      <a href="ueber-mich.html">Über mich</a>
+      <a href="#aktuelles">Aktuelles</a>
+      <a href="#kontakt">Kontakt</a>
+    </nav>
+    <div>
+      <h3>Kontakt</h3>
+      <a href="https://www.instagram.com/tretyakov.mischa?evlk=MWlsbHFubXozcHEzbA%3D%3D&amp;utm_source=qr" target="_blank" rel="noopener noreferrer">Instagram</a>
+      <a href="mailto:mykhaylo.tretyakov@jupabs.de">E-Mail senden</a>
+    </div>
+    <nav aria-label="Rechtliches">
+      <h3>Rechtliches</h3>
+      <a href="impressum.html">Impressum</a>
+      <a href="datenschutz.html">Datenschutz</a>
+    </nav>
+  </div>
+  <p class="footer-legal">Diese Seite ist eine offizielle Präsentation eines Mitglieds des Jugendparlaments Braunschweig.</p>
+</footer>
+  </div>
 </body>
 </html>
