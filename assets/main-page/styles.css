@@ -61,17 +61,20 @@ button{font:inherit;cursor:pointer;color:inherit}
 }
 .menu a:is(:hover, :focus-visible){background:#ffffff12;box-shadow:inset 0 0 0 1px #ffffff24}
 .menu a:active{background:#ffffff20}
-.menu-icon {
-  position: relative;
-  z-index: 1;
+.menu-icon,
+.footer-icon {
   flex: none;
-  width: 26px;
-  height: 26px;
   fill: none;
   stroke: currentColor;
   stroke-width: 1.65;
   stroke-linecap: round;
   stroke-linejoin: round;
+}
+.menu-icon {
+  position: relative;
+  z-index: 1;
+  width: 26px;
+  height: 26px;
 }
 .menu a.menu-instagram {
   margin-block-start: 5px;
@@ -326,15 +329,22 @@ button{font:inherit;cursor:pointer;color:inherit}
 .site-footer p,
 .site-footer a { font: 400 15px/24px var(--sans); }
 .site-footer-grid a {
-  display: block;
+  display: flex;
+  align-items: center;
+  gap: 8px;
   width: fit-content;
   min-height: 36px;
   padding: 4px 0;
   text-decoration: underline;
   text-underline-offset: 3px;
 }
+.footer-icon {
+  width: 16px;
+  height: 16px;
+}
 .site-footer .footer-profile { margin-top: 16px; }
-.site-footer .footer-profile a { display: inline; min-height: 0; padding: 0; }
+.site-footer .footer-profile a { display: inline; min-height: 0; padding: 0; white-space: nowrap; }
+.footer-profile .footer-icon { margin-inline-end: 8px; vertical-align: -0.15em; }
 .site-footer .footer-legal {
   margin-top: 105px;
   padding-top: 22px;
