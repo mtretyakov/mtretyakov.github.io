@@ -10,7 +10,7 @@
   <link rel="icon" href="assets/main-page/favicon.png" type="image/png">
   <link rel="preload" href="assets/main-page/fonts/Merriweather-optical.woff" as="font" type="font/woff" crossorigin>
   <link rel="preload" href="assets/main-page/fonts/Inter-optical.woff" as="font" type="font/woff" crossorigin>
-  <link rel="stylesheet" href="assets/main-page/styles.css?v=5">
+  <link rel="stylesheet" href="assets/main-page/styles.css?v=6">
   <link rel="stylesheet" href="assets/main-page/text-reveal.css">
   <script src="assets/main-page/text-reveal.js" defer></script>
   <script src="assets/main-page/navigation.js?v=3" defer></script>
@@ -63,37 +63,80 @@
 <section class="news-section" id="aktuelles" aria-labelledby="news-title">
   <div class="news-heading">
     <h2 id="news-title">AKTUELLES</h2>
-    <p><em>aus dem </em><strong>Jugendparlament</strong></p>
+    <p><em>aus meiner </em><strong>Arbeit </strong><em>im </em><strong>JuPa</strong></p>
   </div>
 
-  <article class="news-item news-item--1" aria-labelledby="news-1-title">
-    <img class="news-photo" src="assets/main-page/news-1.png" width="386" height="386" alt="Foto zum Gedenktag zur Reichspogromnacht" loading="lazy" decoding="async">
+  <article class="news-item news-item--latest" aria-labelledby="news-bila-zerkwa-title">
+    <span class="news-badge">Neues!</span>
+    <svg class="news-vote-chart" viewBox="0 0 386 386" width="386" height="386" role="img" aria-labelledby="news-vote-title">
+      <title id="news-vote-title">Abstimmung zum Antrag über den Austausch mit Bila Zerkwa: 14 dafür, 0 dagegen, 0 Enthaltungen, 5 nicht beteiligt.</title>
+      <circle cx="193" cy="193" r="176" fill="#404040" stroke="#808080" stroke-width="32"/>
+      <circle cx="193" cy="193" r="176" fill="none" stroke="#64d900" stroke-width="32" pathLength="19" stroke-dasharray="14 5" transform="rotate(-90 193 193)"/>
+      <g fill="#fff" dominant-baseline="central">
+        <g text-anchor="end">
+          <text x="202" y="122">Dafür</text>
+          <text x="202" y="169">Dagegen</text>
+          <text x="202" y="216">Enthalten</text>
+          <text x="202" y="263">Nicht beteiligt</text>
+        </g>
+        <g stroke="#fff" stroke-width="2">
+          <circle cx="233" cy="122" r="13" fill="#64d900"/>
+          <circle cx="233" cy="169" r="13" fill="#e22319"/>
+          <circle cx="233" cy="216" r="13" fill="#e2b319"/>
+          <circle cx="233" cy="263" r="13" fill="#808080"/>
+        </g>
+        <text x="265" y="122">14</text>
+        <text x="265" y="169">0</text>
+        <text x="265" y="216">0</text>
+        <text x="265" y="263">5</text>
+      </g>
+    </svg>
     <div class="news-copy">
-      <h3 class="news-item-title" id="news-1-title"><em>Gedenktag zur</em> <strong>Reichspogromnacht</strong></h3>
-      <p class="news-description">Mischa gedenkt der Opfer nicht nur als JuPa-Mitglied, sondern auch als Mitglied der jüdischen Gemeinde.</p>
-      <p class="news-date"><time datetime="2026-11-09">09.11.2026</time></p>
-      <a class="news-link" href="https://www.instagram.com/p/Dfh_NFREdyP/?avpt=MWVneGNzOGg1emo0bw==" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+      <h3 class="news-item-title" id="news-bila-zerkwa-title"><em>Antrag</em><strong>Mischa <em>als</em><br>Ansprechperson</strong></h3>
+      <p class="news-description">Das Jugendparlament hat Mischa einstimmig als Ansprechperson für den Austausch mit der Partnerstadt Bila Zerkwa (Ukraine) benannt.</p>
+      <p class="news-date"><time datetime="2026-12-07">07.12.2026</time></p>
+      <a class="news-link" href="https://www.instagram.com/tretyakov.mischa/" target="_blank" rel="noopener noreferrer">Zum Instagram-Profil<span class="news-plus" aria-hidden="true"></span></a>
     </div>
   </article>
 
-  <article class="news-item news-item--2" aria-labelledby="news-2-title">
-    <img class="news-photo" src="assets/main-page/news-2.png" width="386" height="386" alt="Ergebnisse der Wahl zum Jugendparlament" loading="lazy" decoding="async">
-    <div class="news-copy">
-      <h3 class="news-item-title" id="news-2-title"><em>Wahl zum JuPa</em><strong>Ergebnisse</strong></h3>
-      <p class="news-description">Mischa gewinnt einen Sitz.</p>
-      <p class="news-date"><time datetime="2026-03-09">09.03.2026</time></p>
-      <a class="news-link" href="https://www.instagram.com/p/DVp1AoUCLaz/?avpt=MW0wNmZhMDdrdTFpcA==" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
-    </div>
-  </article>
+  <details class="news-archive">
+    <summary class="news-action">Weitere Beiträge sehen <span aria-hidden="true">→</span></summary>
+    <div class="news-archive-items">
+      <article class="news-item news-item--1" aria-labelledby="news-1-title">
+        <img class="news-photo" src="assets/main-page/news-1.png" width="386" height="386" alt="Foto zum Gedenktag zur Reichspogromnacht" loading="lazy" decoding="async">
+        <div class="news-copy">
+          <h3 class="news-item-title" id="news-1-title"><em>Gedenktag zur</em> <strong>Reichspogromnacht</strong></h3>
+          <p class="news-description">Mischa gedenkt der Opfer nicht nur als JuPa-Mitglied, sondern auch als Mitglied der jüdischen Gemeinde.</p>
+          <p class="news-date"><time datetime="2026-11-09">09.11.2026</time></p>
+          <a class="news-link" href="https://www.instagram.com/p/Dfh_NFREdyP/?avpt=MWVneGNzOGg1emo0bw==" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+        </div>
+      </article>
 
-  <article class="news-item news-item--3" aria-labelledby="news-3-title">
-    <img class="news-photo" src="assets/main-page/news-3.png" width="386" height="386" alt="Mischa Tretyakov" loading="lazy" decoding="async">
-    <div class="news-copy">
-      <h3 class="news-item-title" id="news-3-title"><em>Kandidat für das</em><strong>Jugendparlament</strong></h3>
-      <p class="news-date"><time datetime="2026-02-26">26.02.2026</time></p>
-      <a class="news-link" href="https://www.instagram.com/p/DVPBx0CCEv6/?jplx=dWJoMGdkbWZudmdp" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+      <article class="news-item news-item--2" aria-labelledby="news-2-title">
+        <img class="news-photo" src="assets/main-page/news-2.png" width="386" height="386" alt="Ergebnisse der Wahl zum Jugendparlament" loading="lazy" decoding="async">
+        <div class="news-copy">
+          <h3 class="news-item-title" id="news-2-title"><em>Wahl zum JuPa</em><strong>Ergebnisse</strong></h3>
+          <p class="news-description">Mischa gewinnt einen Sitz.</p>
+          <p class="news-date"><time datetime="2026-03-09">09.03.2026</time></p>
+          <a class="news-link" href="https://www.instagram.com/p/DVp1AoUCLaz/?avpt=MW0wNmZhMDdrdTFpcA==" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+        </div>
+      </article>
+
+      <article class="news-item news-item--3" aria-labelledby="news-3-title">
+        <img class="news-photo" src="assets/main-page/news-3.png" width="386" height="386" alt="Mischa Tretyakov" loading="lazy" decoding="async">
+        <div class="news-copy">
+          <h3 class="news-item-title" id="news-3-title"><em>Kandidat für das</em><strong>Jugendparlament</strong></h3>
+          <p class="news-date"><time datetime="2026-02-26">26.02.2026</time></p>
+          <a class="news-link" href="https://www.instagram.com/p/DVPBx0CCEv6/?jplx=dWJoMGdkbWZudmdp" target="_blank" rel="noopener noreferrer">Auf Instagram ansehen<span class="news-plus" aria-hidden="true"></span></a>
+        </div>
+      </article>
     </div>
-  </article>
+  </details>
+
+  <div class="news-actions">
+    <a class="news-action" href="https://www.instagram.com/tretyakov.mischa/" target="_blank" rel="noopener noreferrer">Auf Instagram folgen <span aria-hidden="true">→</span></a>
+    <a class="news-action" href="ueber-mich.html">Mehr über mich lesen <span aria-hidden="true">→</span></a>
+  </div>
 </section>
     </main>
 <footer class="site-footer" id="kontakt">
