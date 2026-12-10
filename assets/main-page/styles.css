@@ -263,12 +263,15 @@ button{font:inherit;cursor:pointer;color:inherit}
   background-color: var(--card-background, #1d1d1d);
   box-shadow: inset 0 0 0 1px var(--card-border, transparent);
 }
-:is(.news-item, .news-teaser):is(:focus-within, :target) {
+:is(.news-feature .news-item, .news-teaser):focus-within {
   --card-background: #292929;
   --card-border: #ffffff50;
   --teaser-opacity: 1;
 }
-@media (hover: hover) {
+:where(.news-list) .news-item:is(:focus-within, :target) {
+  --card-border: #ffffff32;
+}
+@media (any-hover: hover) {
   :is(.news-item, .news-teaser):hover {
     --card-background: #292929;
     --card-border: #ffffff50;
