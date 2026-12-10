@@ -1,9 +1,12 @@
 @media (prefers-reduced-motion: no-preference) {
-  .text-reveal-entering {
+  /* Animating the inner CTA keeps the stretched anchor positioned against the card. */
+  .text-reveal-entering:not(.news-link),
+  .news-link.text-reveal-entering .news-link-inner {
     animation: text-reveal-rise .42s cubic-bezier(.22, .61, .36, 1);
   }
 
-  .text-reveal-entering:focus-within {
+  .text-reveal-entering:focus-within,
+  .news-link.text-reveal-entering:focus-within .news-link-inner {
     opacity: 1 !important;
     translate: none !important;
   }
