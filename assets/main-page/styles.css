@@ -171,13 +171,21 @@ button{font:inherit;cursor:pointer;color:inherit}
   .introduction {
     --portrait-width: max(100vw, min(860px, calc(var(--first-screen) * 1.22)));
   }
-  .hero-title { bottom: 62px; }
-  .nickname { font-size: 22px; }
+  .portrait { position: relative; }
+  .hero {
+    min-height: 0;
+    padding: 28px var(--intro-inset) 0;
+  }
+  .hero-title {
+    position: static;
+    text-align: center;
+  }
+  .nickname { margin-inline-start: 0; font-size: 22px; }
   .hero-title h1 { font-size: clamp(28px, 9vw, 65px); }
   .identity {
     justify-content: center;
-    padding-block: 32px 64px;
-    background: linear-gradient(#181818b3, var(--black));
+    min-height: 0;
+    padding-block: 18px 64px;
   }
   .identity .narrow { width: min(502px, 100%); }
   .bio { font-size: 16px; line-height: 25px; }
